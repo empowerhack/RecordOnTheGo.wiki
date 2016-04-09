@@ -1,4 +1,5 @@
 * Bluetooth to link patient and doctor's systems when a visit is happening (to record the visit)
+
 ** There could be a button in the patients phone that says: "allow doctor to access your medical history, and record this visit"
 ** How reliable would the tech be?
 ** Can you get a button in an app to turn on bluetooth?
