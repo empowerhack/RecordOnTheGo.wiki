@@ -3,6 +3,9 @@
 * There could be a button in the patients phone that says: "allow doctor to access your medical history, and record this visit"
 * How reliable would the tech be?
 * Can you get a button in an app to turn on bluetooth?
+* Doctors are likely to be using laptops - bluetooth is a no-go!
+
+
 
 ### Cloud-based system
 
