@@ -4,7 +4,7 @@ Chronic diseases are among the most common illnesses in the world, and are on th
 # Why can only doctors add symptoms and write comments about medicine = add records?
 To assure that the information is only written by doctors and it is medically accurate.
 
-# Why can patient only view their record and add comments (i.e. can't edit)?
+# Why can patients only view their record and add comments (i.e. can't edit)?
 To improve the quality of data and to ensure no misuse of the application, patients will not be able to edit the information that doctors input into their medical history. However, we believe it is important that each patient feels ownership over their data, so they will have full access to view it. To keep users engaged, they will be able to add notes (i.e. comments to their record) instead of giving them editing capability.
 
 # Why can patients remove doctors/organizations?
