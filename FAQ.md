@@ -1,7 +1,7 @@
 # Why chronic diseases (i.e. diabetes, heart disease, hypertension)?
 Chronic diseases are among the most common illnesses in the world, and are on the rise. For the scope of this project we narrowed down to chronic diseases because they are the hardest manage, and require longitudinal care. Given that doctors only in refugee camps only have about 10-20 minutes per a patient, we believe that this time would be more efficiently used with a digital health record. 
 
-# Why can only doctors add symptoms and write comments about medicine = add records?
+# Why can only doctors add records?
 To assure that the information is only written by doctors and it is medically accurate.
 
 # Why can patients only view their record and add comments (i.e. can't edit)?
